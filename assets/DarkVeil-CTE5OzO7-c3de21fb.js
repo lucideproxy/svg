@@ -1,4 +1,4 @@
-import{r as o,j}from"./react-BNEptbwn-ecf24589.js";import{b4 as V}from"./index-BPS4_oBA-ecf24589.js";import{R as k,T as D,P as A,V as J,M as K}from"./ogl-BWe_HKY6-ecf24589.js";import"./motion-xqCDm5A1-ecf24589.js";const O=`
+import{r as o,j}from"./react-BNEptbwn-c3de21fb.js";import{b4 as V}from"./index-D4Uk1qel-c3de21fb.js";import{R as k,T as D,P as A,V as J,M as K}from"./ogl-BWe_HKY6-c3de21fb.js";import"./motion-xqCDm5A1-c3de21fb.js";const O=`
 attribute vec2 position;
 void main(){gl_Position=vec4(position,0.0,1.0);}
 `,Q=`

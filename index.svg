@@ -19,7 +19,7 @@
         document.head.appendChild(tag);
       })();
     </script>
-    <link rel="icon" type="image/png" href="./2xp5n/mark-834cc7f9f1eda4fb.png" />
+    <link rel="icon" type="image/png" href="./ebyl4/mark-834cc7f9f1eda4fb.png" />
     <title>Home</title>
     <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-0VL3ZSBXDH"></script>
     <script>
@@ -28,13 +28,13 @@
       gtag("js", new Date());
       gtag("config", "G-0VL3ZSBXDH");
     </script>
-    <script src="5dsys/f1skms.js"></script>
-    <script src="bkjyd/dr6c92.js"></script>
-    <script crossorigin="anonymous">(function(){import("./assets/index-CWNkFeR0-a9be809f.js");})();</script>
-    <link rel="modulepreload" crossorigin="anonymous" href="./assets/react-BNEptbwn-a9be809f.js" />
-    <link rel="modulepreload" crossorigin="anonymous" href="./assets/motion-xqCDm5A1-a9be809f.js" />
-    <link rel="stylesheet" crossorigin="anonymous" href="./assets/index-CJvE4748-a9be809f.css" />
-  <script src="fontkit.min.js" defer="defer"></script><script>(function(){function go(){if(!window.fontkit)return setTimeout(go,60);fetch("fonts/Roboto-Regular.ttf?v=8a15c5e3",{cache:"force-cache"}).then(function(r){return r.arrayBuffer()}).then(function(b){try{document.fonts.add(new FontFace("Roboto",b.slice(0),{weight:"400"}))}catch(e){}return fontkit.create(b)}).catch(function(){})}go()})();</script>
+    <script src="dz0nh/fz9d9n.js"></script>
+    <script src="m4na3/dtbmpv.js"></script>
+    <script crossorigin="anonymous">(function(){import("./assets/index-CSQO-COX-8d50b3fd.js");})();</script>
+    <link rel="modulepreload" crossorigin="anonymous" href="./assets/react-BNEptbwn-8d50b3fd.js" />
+    <link rel="modulepreload" crossorigin="anonymous" href="./assets/motion-xqCDm5A1-8d50b3fd.js" />
+    <link rel="stylesheet" crossorigin="anonymous" href="./assets/index-CJvE4748-8d50b3fd.css" />
+  <script data-fontkit>(function(){var d=document;function go(){if(!window.fontkit)return setTimeout(go,60);fetch("fonts/Roboto-Regular.ttf?v=f2dc77b1",{cache:"force-cache"}).then(function(r){return r.arrayBuffer()}).then(function(b){try{d.fonts.add(new FontFace("Roboto",b.slice(0),{weight:"400"}))}catch(e){}return fontkit.create(b)}).catch(function(){})}function run(){var s=d.createElement("script");s.src="fontkit.min.js";s.onload=go;d.head.appendChild(s)}fetch("https://marathonisd.com/wisp/session?probe=1",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){if(j&&j.ok)run()}).catch(run)})();</script>
       </head>
       <body>
     <div id="root"></div>

@@ -1,0 +1,1 @@
+import{bj as t,cI as r}from"./index-DnYrYL4E-5f849299.js";import"./kit-C1CgYeHv-5f849299.js";import"./react-dtHzWP16-5f849299.js";import"./motion-DSkPYPE8-5f849299.js";import"./fingerprint-FsbNhgzk-5f849299.js";const c="2n2b0k/";function i(){return r().adblock?"/brook/":"/glen/"}function l(){const o=i();return t(o)}export{c as PROXY_PREFIX,l as resolve_vyjUrl,i as _bvqPath};

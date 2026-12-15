@@ -1,0 +1,1 @@
+const e={perChannel:25},a="Play money — coins have no real value",s="/api/v3/hub/staff/economy",n={stats:s,user:`${s}/users/:id`,ledger:`${s}/users/:id/ledger`,adjust:`${s}/users/:id/adjust`};export{n as E,a as P,e as V};

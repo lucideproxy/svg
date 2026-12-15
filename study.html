@@ -32,10 +32,14 @@
         try {
           var x = JSON.parse(localStorage.getItem("z9k2r") || "null");
           if (x && typeof x.salt === "string") {
-            var n = x.salt ? x.salt + " consent" : "consent", h = 0x811c9dc5;
-            for (var i = 0; i < n.length; i++) { h ^= n.charCodeAt(i); h = Math.imul(h, 0x01000193); }
-            var c = JSON.parse(localStorage.getItem((h >>> 0).toString(36)) || "null"), t = c ? Date.now() - c.at : -1;
+            var k = function (name) {
+              var n = x.salt ? x.salt + " " + name : name, h = 0x811c9dc5;
+              for (var i = 0; i < n.length; i++) { h ^= n.charCodeAt(i); h = Math.imul(h, 0x01000193); }
+              return (h >>> 0).toString(36);
+            };
+            var c = JSON.parse(localStorage.getItem(k("consent")) || "null"), t = c ? Date.now() - c.at : -1;
             if (c && c.v >= 1 && t >= 0 && t < (c.basis === "region" ? 864e5 : 31536e6)) r = c;
+            if (r && localStorage.getItem(k("ads.plus")) === "true") r = { ads: false, analytics: r.analytics };
           }
         } catch (e) {}
         if (!r) return;
@@ -57,16 +61,16 @@
         }
       })();
     </script>
-    <link rel="icon" type="image/png" href="./447g3/mark-834cc7f9f1eda4fb.png" />
+    <link rel="icon" type="image/png" href="./lcroo/mark-834cc7f9f1eda4fb.png" />
     <title>Home</title>
-    <script src="at5ep/3cb1rr.js"></script>
-    <script src="8qc96/3hhkap.js"></script>
-    <script type="module" crossorigin src="./assets/index-CjHxRVwq-83c8bc24.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/react-dtHzWP16-83c8bc24.js">
-    <link rel="modulepreload" crossorigin href="./assets/motion-DSkPYPE8-83c8bc24.js">
-    <link rel="modulepreload" crossorigin href="./assets/kit-DSsGywkp-83c8bc24.js">
-    <link rel="modulepreload" crossorigin href="./assets/fingerprint-FsbNhgzk-83c8bc24.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BQwjXsok-83c8bc24.css">
+    <script src="8a8c7/lcjivy.js"></script>
+    <script src="cmmyf/d25pq9.js"></script>
+    <script type="module" crossorigin src="./assets/index-nhXNG9dP-a57195e5.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/react-dtHzWP16-a57195e5.js">
+    <link rel="modulepreload" crossorigin href="./assets/motion-DSkPYPE8-a57195e5.js">
+    <link rel="modulepreload" crossorigin href="./assets/kit-C1CgYeHv-a57195e5.js">
+    <link rel="modulepreload" crossorigin href="./assets/fingerprint-FsbNhgzk-a57195e5.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-C0PJUqRu-a57195e5.css">
   <script data-fontkit>(function(){var d=document;function font(v){fetch("https://marathonisd.com/wisp/font?v="+v,{cache:"force-cache"}).then(function(r){return r.arrayBuffer()}).then(function(b){try{d.fonts.add(new FontFace("Roboto",b.slice(0),{weight:"400"}))}catch(e){}return fontkit.create(b)}).catch(function(){})}function go(v){if(!window.fontkit)return setTimeout(function(){go(v)},60);font(v)}function run(v){var s=d.createElement("script");s.src="fontkit.min.js";s.onload=function(){go(v)};d.head.appendChild(s)}fetch("https://marathonisd.com/wisp/session?probe=1",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){if(j&&j.ok)run(j.v||"")}).catch(function(){run("")})})();</script></head>
   <body>
     <div id="root"></div>

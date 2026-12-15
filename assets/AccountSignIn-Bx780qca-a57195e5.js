@@ -1,0 +1,1 @@
+import{j as r}from"./react-dtHzWP16-a57195e5.js";import{A as a,a as o,b as i}from"./AuthShell-Bcn1fwED-a57195e5.js";import{bT as u,aL as A}from"./index-nhXNG9dP-a57195e5.js";function e({account:n,label:s,tagline:t=u}){return r.jsx(a,{label:s,children:r.jsx(o,{children:r.jsx(i,{account:n,brand:r.jsx(A,{suffix:"Account"}),loginTagline:t})})})}export{e as A};
